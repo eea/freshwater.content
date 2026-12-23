@@ -3,6 +3,10 @@ Changelog
 
 5.3-dev0 - (unreleased)
 ---------------------------
+* Bug fix: The eea.api.dataconnector ``_get_data`` patch uses the connector's
+  Discodata timeouts and circuit breaker, so an unresponsive Discodata no longer
+  blocks Plone workers. Requires eea.api.dataconnector >= 14.0.
+  [nileshgulia1]
 
 5.2 - (2026-08-24)
 ---------------------------

@@ -39,6 +39,7 @@ setup(
     install_requires=[
         'setuptools',
         'collective.bookmarks',
+        'eea.api.dataconnector>=14.0',
     ],
     # -*- Extra requirements: -*-
     extras_require={
